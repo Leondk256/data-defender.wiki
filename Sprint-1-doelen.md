@@ -8,10 +8,8 @@
 - Schip
 - Schip kan schieten
 - Schip collision
-
 - Enemy
 - Enemy health
-
 - Blackhole
 
 
