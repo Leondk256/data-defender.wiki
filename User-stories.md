@@ -21,3 +21,16 @@
 * Mechanics:
 1. Meerdere vragen in de black hole, zodat ik meer leer.
 
+# Als developer wil ik:
+## Design/graphics:
+1. Social media themed levels, omdat dit bij het thema past.
+2. Asteroid themed levels, omdat dit bij het space thema past.
+
+## Gameplay changes:
+* Core:
+1. Een game waarbij je met een schip op een enemy schiet en hij health verliest, omdat dit een leuke twist geeft als source van entertainment naast dat de kinderen iets bijgebracht word.
+2. Een aantal vragen die gesteld worden over informatie delen, zodat de kinderen in contact komen met het hoofdprobleem van gevoelige informatie delen.
+
+* Progression:
+
+* Mechanics:
