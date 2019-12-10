@@ -1,4 +1,4 @@
-# Sprint 1 doelen
+# Doelen
 **Startscherm**
 - Start knop
 - Naam invullen
