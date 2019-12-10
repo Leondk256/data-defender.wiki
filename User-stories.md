@@ -32,5 +32,7 @@
 2. Een aantal vragen die gesteld worden over informatie delen, zodat de kinderen in contact komen met het hoofdprobleem van gevoelige informatie delen.
 
 * Progression:
+1. Een crafting systeem, omdat de kinderen ook van Minecraft houden
+2. Een highscore systeem, omdat dit voor replayability zorgt en een competitive gevoel.
 
 * Mechanics:
