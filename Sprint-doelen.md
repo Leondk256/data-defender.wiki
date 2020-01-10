@@ -17,8 +17,6 @@
 - Graphics tekenen,inscannen en implementeren.
 - Een mooie georganiseerde manier vinden om deze graphics te implementeren op elk Gamescreen.
 - Asteroid Social media thema levels
-- (optional) crafting systeem
-- Winkeltje waar je coins kan uitgeven voor upgrades
 
 **Levelscherm**
 
