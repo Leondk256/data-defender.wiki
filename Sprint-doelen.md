@@ -18,7 +18,8 @@
 - Een mooie georganiseerde manier vinden om deze graphics te implementeren op elk Gamescreen.
 - Asteroid Social media thema levels
 
-**Levelscherm**
+**Game over scherm**
+- Een Game over scherm waar je belandt wanneer je geen levens meer hebt en je terug kunt naar het startscherm.
 
 # Doelen Sprint 3
 **Algemeen**
@@ -36,7 +37,4 @@
 - Voeg meer vragen toe aan de vragen object, kies ze random uit, en laat de blackhole hierop reageren.
 
 **Titelscherm**
-- Voeg titelscherm toe, met je gekozen schip erop. en een bedankje.
-
-**Game over scherm**
-- Een Game over scherm waar je belandt wanneer je geen levens meer hebt en je terug kunt naar het startscherm.
+- Voeg het titelscherm toe met je gekozen schip erop, met een bedankje aan de speler zelf.
