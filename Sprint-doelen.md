@@ -30,12 +30,13 @@
 
 **Startscherm**
 - Tutorial op het startscherm toevoegen.
+- 
 
 **Levelscherm**
-- Bullet upgrades as the game progresses. 
-- Finish photoshopping all the graphics and implementing them.
+- Bullet upgrades terwijl je richting het einde speelt.
+- Finish alle photoshopping van objecten en tekeningen en implementeer deze.
 - Voeg mechanics toe aan alle bosses
 - Voeg meer vragen toe aan de vragen object, kies ze random uit, en laat de blackhole hierop reageren.
 
 **Titelscherm**
-- Voeg titelscherm toe, met je gekozen schip erop. en een bedankt thanks.
+- Voeg titelscherm toe, met je gekozen schip erop. en een bedankje.
