@@ -14,7 +14,7 @@
 
 # Doelen Sprint 2
 **Algemeen**
-- Graphics tekenen,inscannen en implementeren.
+- Graphics tekenen, inscannen en implementeren.
 - Een mooie georganiseerde manier vinden om deze graphics te implementeren op elk Gamescreen.
 - Asteroid Social media thema levels
 
@@ -28,7 +28,6 @@
 
 **Startscherm**
 - Tutorial op het startscherm toevoegen.
-- 
 
 **Levelscherm**
 - Bullet upgrades terwijl je richting het einde speelt.
