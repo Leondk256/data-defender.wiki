@@ -21,6 +21,11 @@
 **Game over scherm**
 - Een Game over scherm waar je belandt wanneer je geen levens meer hebt en je terug kunt naar het startscherm.
 
+**Bug fix**
+- Midgame je naam niet meer kunnen veranderen
+- Schieten heeft een cooldown nodig
+- Schip gaat sneller dan je kogels
+
 # Doelen Sprint 3
 **Algemeen**
 - Voeg favicon toe.
