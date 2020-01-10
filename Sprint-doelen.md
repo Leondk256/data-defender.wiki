@@ -37,4 +37,4 @@
 - Voeg meer vragen toe aan de vragen object, kies ze random uit, en laat de blackhole hierop reageren.
 
 **Titelscherm**
-- Voeg het titelscherm toe met je gekozen schip erop, met een bedankje aan de speler zelf.
+- Een titelscherm toe met je gekozen schip erop, met een bedankje aan de speler zelf.
