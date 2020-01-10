@@ -38,3 +38,6 @@
 
 **Titelscherm**
 - Voeg titelscherm toe, met je gekozen schip erop. en een bedankje.
+
+**Game over scherm**
+- Een Game over scherm waar je belandt wanneer je geen levens meer hebt en je terug kunt naar het startscherm.
