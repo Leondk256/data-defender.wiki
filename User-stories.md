@@ -1,3 +1,5 @@
+##bezoek 1:
+
 # Als basischool student wil ik:
 
 ## Design/graphics:
@@ -36,3 +38,25 @@
 2. Een highscore systeem, omdat dit voor replayability zorgt en een competitive gevoel.
 
 * Mechanics:
+
+##Bezoek 2:
+
+# Als basischool student wil ik:
+
+## Design/graphics:
+- Een roze schip voor meisjes.
+
+## Gameplay changes:
+* Core:
+- Minder vaak kunnen schieten omdat het te snel gaat.
+- Dat het spel moeilijker is, omdat het te makkelijk is.
+- Nieuwe Levels die moeilijker zijn, voor een langer spel.
+- Meer kleine enemies, 
+
+* Progression:
+- Meer soorten kogels
+
+* Mechanics:
+
+
+
