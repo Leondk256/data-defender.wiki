@@ -1,0 +1,1 @@
+![Klassendiagram](https://i.imgur.com/yC2Guop.png)
